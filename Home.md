@@ -49,7 +49,7 @@ As you mentioned in the feature list, I used everything:
 4) Classes - You must work with classes creating objects
 
 1)I created 2 windows using Swing. When you will click a "start" button the next one will open.
-2)I work with external files, I import some things for frame working.
+2)I work with external files as database, added FileWriter and Filereader moreover I added PrintWriter, which shows every button you have pressed on a console system.
 3)In the code, you can see several try and catch blocks.
 4)In this code also provided classes and objects.
 
